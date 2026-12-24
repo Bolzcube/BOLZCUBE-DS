@@ -1,6 +1,17 @@
 # BOLZCUBE DS
 **Six systems on two screens** · DS Lite · R4 · Development preview
 
+**[▶ Christmas update · 30 seconds](https://bolzcube.com/neuigkeiten.html?lang=en)** · [Deutsch](#deutsch) · [Español](https://bolzcube.com/neuigkeiten.html?lang=es) · [简体中文](https://bolzcube.com/neuigkeiten.html?lang=zh-CN)
+
+| DS Lite · R4 required | Modded 2DS or 3DS |
+| --- | --- |
+| <img src="https://bolzcube.com/assets/x24-ds.png" alt="BOLZCUBE DS preview" width="240"> | <img src="https://bolzcube.com/assets/x24-two.png" alt="BOLZCUBE 2DS preview" width="300"> |
+| BOLZCUBE DS is coming soon. Request it now at [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com?subject=BOLZCUBE%20DS%20-%20DS%20Lite%20R4). | BOLZCUBE 2DS is coming soon. A separate R4 edition will follow later. |
+
+**BC64 · 24 December 2026** — The Nintendo 64 emulator loaded 16 time trial starting grids in simulation. The video compares reference images with test frames. A complete race and testing on physical DS Lite hardware are still ahead.
+
+Merry Christmas and thank you for your support!
+
 I’m Stefan, an independent developer in Germany. I wanted my favourite games in one place on my DS Lite, even when they came from different systems.
 
 [![Library, cover selection and shared favourites](https://raw.githubusercontent.com/Bolzcube/BOLZCUBE-OS/main/assets/ds-tour.jpg)](https://github.com/Bolzcube/BOLZCUBE-OS/blob/main/docs/DS-Tour.md)
@@ -26,9 +37,15 @@ In my tests, selected games from Nintendo DS, Game Boy, Game Boy Color, Game Boy
 
 ### Release plan
 
-I plan to make BOLZCUBE DS free through the [BOLZCUBE website](https://bolzcube.com/?lang=en#interesse) after email confirmation. The DS build is still in development. I’m starting with DS Lite and plan to explore 2DS and 3DS later.
+I plan to make BOLZCUBE DS free through the [BOLZCUBE website](https://bolzcube.com/?lang=en#interesse) after email confirmation. The DS build is still in development. The 2DS edition is a separate project.
 
 ### Deutsch
+
+**[Weihnachtsvideo ansehen](https://bolzcube.com/neuigkeiten.html?lang=de)** · Frohes Fest und danke für eure Unterstützung!
+
+BOLZCUBE DS für den DS Lite setzt eine R4-Karte voraus und kann schon jetzt über [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com) angefragt werden. BOLZCUBE 2DS kommt bald für modifizierte 2DS- und 3DS-Geräte. Eine eigene R4-Version folgt später.
+
+BC64 hat in der Simulation alle 16 Streckenstarts des Zeitfahrens geladen. Ein vollständiges Rennen und der Test auf dem echten DS Lite stehen noch aus.
 
 Eine Bibliothek für sechs Systeme, mit Favoriten und direkter Auswahl auf dem unteren Bildschirm. In meinen Tests liefen ausgewählte Spiele aller sechs Systeme flüssig. N64 und GameCube bleiben Experimente. Speichern und wiederholte Systemwechsel prüfe ich gesondert auf dem DS Lite.
 
