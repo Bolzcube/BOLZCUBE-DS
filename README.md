@@ -1,12 +1,24 @@
 # BOLZCUBE DS
-**Six systems on two screens** · DS Lite · R4 · Development preview
+**The first DS Lite version is ready · 0.5.13** · [Deutsch](#deutsch)
+
+I tested BOLZCUBE DS on my DS Lite with an R4 card. The library brings DS, GB, GBC, GBA, NES and SNES together. The games I tested ran well. Compatibility can vary by game and card, and I’ll keep improving the software.
+
+**[Get BOLZCUBE DS for free](https://bolzcube.com/?lang=en#interesse)** · Register and confirm your email address. I’ll send your personal download link separately within 24 hours of confirmation. Already confirmed? [Email me](mailto:kontakt@bolzcube.com) from your registered address.
+
+You need a compatible R4 card. No games or game ROMs are included. Tap the touchscreen to open the return menu. For DS games press **L + R + SELECT**.
+
+| First release · Erste Fassung | Requirements · Voraussetzungen |
+| --- | --- |
+| ![BOLZCUBE DS 0.5.13 menu illustration](images/first-release.png) | ![DS Lite and compatible R4 card required](images/r4-requirements.png) |
+
+### Development archive
 
 **[▶ Christmas update · 30 seconds](https://bolzcube.com/neuigkeiten.html?lang=en)** · [Deutsch](#deutsch) · [Español](https://bolzcube.com/neuigkeiten.html?lang=es) · [简体中文](https://bolzcube.com/neuigkeiten.html?lang=zh-CN)
 
 | DS Lite · R4 required | Modded 2DS or 3DS |
 | --- | --- |
 | <img src="https://bolzcube.com/assets/x24-ds.png" alt="BOLZCUBE DS preview" width="240"> | <img src="https://bolzcube.com/assets/x24-two.png" alt="BOLZCUBE 2DS preview" width="300"> |
-| BOLZCUBE DS is coming soon. Request it now at [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com?subject=BOLZCUBE%20DS%20-%20DS%20Lite%20R4). | BOLZCUBE 2DS is coming soon. A separate R4 edition will follow later. |
+| [Free DS Lite version](https://bolzcube.com/?lang=en#interesse). | BOLZCUBE 2DS is coming soon. A separate R4 edition will follow later. |
 
 **BC64 · 24 December 2026** — The Nintendo 64 emulator loaded 16 time trial starting grids in simulation. The video compares reference images with test frames. A complete race and testing on physical DS Lite hardware are still ahead.
 
@@ -35,21 +47,15 @@ In my tests, selected games from Nintendo DS, Game Boy, Game Boy Color, Game Boy
 
 **20 December 2026** · In five simulated sequences with build 0.5.6, eleven SNES starts produced an audio signal and returned to the library. Real-device saving and repeated system changes need their own checks. I’m working towards playable N64 and GameCube games on the DS Lite. An N64 experiment reached a title screen in simulation. Both systems remain experimental.
 
-### Release plan
-
-I plan to make BOLZCUBE DS free through the [BOLZCUBE website](https://bolzcube.com/?lang=en#interesse) after email confirmation. The DS build is still in development. The 2DS edition is a separate project.
-
 ### Deutsch
 
-**[Weihnachtsvideo ansehen](https://bolzcube.com/neuigkeiten.html?lang=de)** · Frohes Fest und danke für eure Unterstützung!
+**Die erste Fassung für den DS Lite ist fertig!** Auf meinem DS Lite mit R4-Karte liefen die getesteten Spiele aus allen sechs Systemen. Die Kompatibilität kann je nach Spiel und Karte variieren. Ich arbeite weiter an Optimierungen und Updates.
 
-BOLZCUBE DS für den DS Lite setzt eine R4-Karte voraus und kann schon jetzt über [kontakt@bolzcube.com](mailto:kontakt@bolzcube.com) angefragt werden. BOLZCUBE 2DS kommt bald für modifizierte 2DS- und 3DS-Geräte. Eine eigene R4-Version folgt später.
+**[BOLZCUBE DS kostenlos anfordern](https://bolzcube.com/?lang=de#interesse)** · Registriere dich und bestätige deine E-Mail-Adresse. Innerhalb von 24 Stunden nach der Bestätigung schicke ich dir deinen persönlichen Downloadlink in einer separaten E-Mail. Schon bestätigt? [Schreib mir](mailto:kontakt@bolzcube.com) von deiner registrierten Adresse.
 
-BC64 hat in der Simulation alle 16 Streckenstarts des Zeitfahrens geladen. Ein vollständiges Rennen und der Test auf dem echten DS Lite stehen noch aus.
+Du brauchst eine kompatible R4-Karte. Spiele und Spiel-ROMs sind nicht enthalten. Tippe auf den Touchscreen, um über das Menü zur Spieleauswahl zurückzukehren. Bei DS-Spielen drückst du **L + R + SELECT**.
 
-Eine Bibliothek für sechs Systeme, mit Favoriten und direkter Auswahl auf dem unteren Bildschirm. In meinen Tests liefen ausgewählte Spiele aller sechs Systeme flüssig. N64 und GameCube bleiben Experimente. Speichern und wiederholte Systemwechsel prüfe ich gesondert auf dem DS Lite.
-
-Nach Veröffentlichung soll BOLZCUBE DS über die [bestätigte Website-Anmeldung](https://bolzcube.com/?lang=de#interesse) kostenlos erhältlich sein. Ein Download steht noch aus.
+BOLZCUBE 2DS ist ein separates Projekt. N64 und GameCube bleiben experimentell.
 
 ### Feedback
 
