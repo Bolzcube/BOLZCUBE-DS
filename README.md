@@ -11,6 +11,18 @@ You need a compatible R4 card. No games or game ROMs are included. Tap the touch
 | --- | --- |
 | ![BOLZCUBE DS 0.5.13 menu illustration](images/first-release.png) | ![DS Lite and compatible R4 card required](images/r4-requirements.png) |
 
+### BC64 · Nintendo 64 on DS Lite and 2DS?
+
+Two snapshots from our Mario Kart 64 graphics tests. On the left is a DS Lite simulation. On the right is the 2DS build running in Azahar on a PC. Can you spot the difference in how the track looks?
+
+![BC64 development tests with two Mario Kart 64 race scenes, DS Lite simulation on the left and 2DS in Azahar on the right](images/bc64-ds-lite-2ds.png)
+
+These stills show rendering progress. They don't demonstrate real-time gameplay on either handheld. BC64 is still in development and is separate from the DS Lite download.
+
+**Deutsch** · Zwei Einblicke in unsere BC64-Grafiktests mit Mario Kart 64. Links seht ihr die DS-Lite-Simulation, rechts die 2DS-Fassung in Azahar am PC. Wie flüssig das Rennen auf den Geräten läuft, lässt sich an diesen Bildern noch nicht ablesen. BC64 ist in Entwicklung und im DS-Lite-Download nicht enthalten.
+
+[Project updates](https://bolzcube.com/neuigkeiten.html?lang=en) · [Neuigkeiten](https://bolzcube.com/neuigkeiten.html?lang=de) · [Feedback](mailto:kontakt@bolzcube.com)
+
 ### Development archive
 
 **[â–¶ Christmas update Â· 30 seconds](https://bolzcube.com/neuigkeiten.html?lang=en)** Â· [Deutsch](#deutsch) Â· [EspaÃ±ol](https://bolzcube.com/neuigkeiten.html?lang=es) Â· [ç®€ä½“ä¸­æ–‡](https://bolzcube.com/neuigkeiten.html?lang=zh-CN)
